@@ -103,5 +103,21 @@ joblib
 ---
 
 
+## 📸 Screenshots
 
-If you found this project helpful, consider giving it a ⭐ on GitHub.
+ <p align="center">
+  <img src="screenshots/palnt_growth.png" width="45%">
+  <img src="screenshots/avg_growth_days.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="screenshots/model_prediction.png" width="45%">
+  <img src="screenshots/growth.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="screenshots/prediction_result.png" width="45%">
+  <img src="screenshots/histoty.png" width="45%">
+</p>
+
+
